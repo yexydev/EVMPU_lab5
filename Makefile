@@ -15,9 +15,6 @@ all: $(TARGET)
 $(TARGET): $(SRC)
 	$(CXX) $(SRC) -o $(TARGET) $(CXXFLAGS) $(LDFLAGS)
 
-c: lab5.c
-	$(CC) lab5.c -o $(TARGET) $(CFLAGS) $(C_LIBS)
-
 run: $(TARGET)
 	./$(TARGET)
 
